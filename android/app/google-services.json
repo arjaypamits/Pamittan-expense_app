@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153312058379",
+    "project_id": "ite124-auth-demo-da29b",
+    "storage_bucket": "ite124-auth-demo-da29b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153312058379:android:4e616ae0c0fef566a03b0e",
+        "android_client_info": {
+          "package_name": "com.example.firebase_auth_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDscHodbFKEzSDX3SbwmRagAAoXRo5XOO0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
