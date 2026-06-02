@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 
 class AuthScreen extends StatefulWidget {
   const AuthScreen({super.key});
@@ -26,9 +27,48 @@ class _AuthScreenState extends State<AuthScreen> {
     super.dispose();
   }
 
-  // TODO (Part 6): connect this to Firebase.
   Future<void> _submit() async {
-    // Empty for now.
+    final email = _emailController.text.trim();
+    final password = _passwordController.text.trim();
+
+    // Basic client-side check before calling Firebase.
+    if (email.isEmpty || password.isEmpty) {
+      setState(() => _errorMessage = 'Please fill in all fields.');
+      return;
+    }
+
+    setState(() {
+      _isLoading = true;
+      _errorMessage = null;
+    });
+
+    try {
+      if (_isLogin) {
+        // Existing user signs in.
+        await FirebaseAuth.instance.signInWithEmailAndPassword(
+          email: email,
+          password: password,
+        );
+      } else {
+        // New user account is created.
+        await FirebaseAuth.instance.createUserWithEmailAndPassword(
+          email: email,
+          password: password,
+        );
+      }
+      // On success: we do NOT navigate manually.
+      // The AuthGate's StreamBuilder detects the change and shows HomeScreen.
+    } on FirebaseAuthException catch (e) {
+      // Firebase gives us a specific error code we can show the user.
+      setState(() {
+        _errorMessage = e.message ?? 'Authentication failed.';
+      });
+    } finally {
+      // Only update state if the widget is still on screen.
+      if (mounted) {
+        setState(() => _isLoading = false);
+      }
+    }
   }
 
   @override
