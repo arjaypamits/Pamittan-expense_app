@@ -1,6 +1,6 @@
 {
-    "name": "firebase_auth_demo",
-    "short_name": "firebase_auth_demo",
+    "name": "Pamits ExpenseTrack",
+    "short_name": "Pamits ExpenseTrack",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

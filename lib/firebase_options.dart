@@ -5,15 +5,6 @@ import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
 
 /// Default [FirebaseOptions] for use with your Firebase apps.
-///
-/// Example:
-/// ```dart
-/// import 'firebase_options.dart';
-/// // ...
-/// await Firebase.initializeApp(
-///   options: DefaultFirebaseOptions.currentPlatform,
-/// );
-/// ```
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
@@ -41,46 +32,46 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCk3MYLWVGSgddWCt7kykKQl94pLZdZq7w',
-    appId: '1:153312058379:web:c621f9a91e70adcba03b0e',
-    messagingSenderId: '153312058379',
-    projectId: 'ite124-auth-demo-da29b',
-    authDomain: 'ite124-auth-demo-da29b.firebaseapp.com',
-    storageBucket: 'ite124-auth-demo-da29b.firebasestorage.app',
+    apiKey: 'AIzaSyDCZhptvnfF7SwodxmwvUxL4P19mZChx-Q',
+    appId: '1:214775796008:web:f84f085978bbdb1959c01d',
+    messagingSenderId: '214775796008',
+    projectId: 'ite124-auth-demo-be703',
+    authDomain: 'ite124-auth-demo-be703.firebaseapp.com',
+    storageBucket: 'ite124-auth-demo-be703.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDscHodbFKEzSDX3SbwmRagAAoXRo5XOO0',
-    appId: '1:153312058379:android:4e616ae0c0fef566a03b0e',
-    messagingSenderId: '153312058379',
-    projectId: 'ite124-auth-demo-da29b',
-    storageBucket: 'ite124-auth-demo-da29b.firebasestorage.app',
+    apiKey: 'AIzaSyBArf9MO2ZAV_tSofmwj11-nLa9bSTv0TA',
+    appId: '1:214775796008:android:6c4acbdbc2733d1a59c01d',
+    messagingSenderId: '214775796008',
+    projectId: 'ite124-auth-demo-be703',
+    storageBucket: 'ite124-auth-demo-be703.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyD_-iiHE3NeMLPWmuGa6ri-zDdtEskD-v0',
-    appId: '1:153312058379:ios:5bf8e181e3e1af5da03b0e',
-    messagingSenderId: '153312058379',
-    projectId: 'ite124-auth-demo-da29b',
-    storageBucket: 'ite124-auth-demo-da29b.firebasestorage.app',
+    apiKey: 'AIzaSyCTvzGeSnIv9Brx15P2j0Wr2fS9X5LB2OU',
+    appId: '1:214775796008:ios:cfbb8435caafa81b59c01d',
+    messagingSenderId: '214775796008',
+    projectId: 'ite124-auth-demo-be703',
+    storageBucket: 'ite124-auth-demo-be703.firebasestorage.app',
     iosBundleId: 'com.example.firebaseAuthDemo',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyD_-iiHE3NeMLPWmuGa6ri-zDdtEskD-v0',
-    appId: '1:153312058379:ios:5bf8e181e3e1af5da03b0e',
-    messagingSenderId: '153312058379',
-    projectId: 'ite124-auth-demo-da29b',
-    storageBucket: 'ite124-auth-demo-da29b.firebasestorage.app',
+    apiKey: 'AIzaSyCTvzGeSnIv9Brx15P2j0Wr2fS9X5LB2OU',
+    appId: '1:214775796008:ios:cfbb8435caafa81b59c01d',
+    messagingSenderId: '214775796008',
+    projectId: 'ite124-auth-demo-be703',
+    storageBucket: 'ite124-auth-demo-be703.firebasestorage.app',
     iosBundleId: 'com.example.firebaseAuthDemo',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyCk3MYLWVGSgddWCt7kykKQl94pLZdZq7w',
-    appId: '1:153312058379:web:8657d2eae9b19625a03b0e',
-    messagingSenderId: '153312058379',
-    projectId: 'ite124-auth-demo-da29b',
-    authDomain: 'ite124-auth-demo-da29b.firebaseapp.com',
-    storageBucket: 'ite124-auth-demo-da29b.firebasestorage.app',
+    apiKey: 'AIzaSyDCZhptvnfF7SwodxmwvUxL4P19mZChx-Q',
+    appId: '1:214775796008:web:0eee3de31665d10f59c01d',
+    messagingSenderId: '214775796008',
+    projectId: 'ite124-auth-demo-be703',
+    authDomain: 'ite124-auth-demo-be703.firebaseapp.com',
+    storageBucket: 'ite124-auth-demo-be703.firebasestorage.app',
   );
 }
